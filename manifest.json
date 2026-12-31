@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Chesslet Review Button",
+  "version": "1.0.0",
+  "description": "Adds a discreet Review button on chess.com game pages to open the game on chesslet.org.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.chess.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chesslet-review@local.extension",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
